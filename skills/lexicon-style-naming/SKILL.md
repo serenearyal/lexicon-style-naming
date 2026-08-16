@@ -1,5 +1,5 @@
 ---
-name: naming-sprint
+name: lexicon-style-naming
 description: Run a Lexicon Branding-style naming sprint for a product or company - parallel creative teams (one blind), volume generation with judgment banned, sound-symbolism scoring, and trademark/app-store/linguistic screens. Use when the user wants brand names, a product rename, a company name, or naming help.
 ---
 

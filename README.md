@@ -21,7 +21,7 @@ vetoing names.
 ## What it does
 
 ```
-/naming-sprint a sleep-recovery app for Apple Watch, currently called SleepStats
+/lexicon-style-naming a sleep-recovery app for Apple Watch, currently called SleepStats
 ```
 
 1. **Diagnostic** - the strategic frame plus the one line that matters:
@@ -52,7 +52,7 @@ you want something lighter.
 **As a plugin** (from your marketplace, if you list it there):
 
 ```
-/plugin install naming-sprint
+/plugin install lexicon-style-naming
 ```
 
 **Manually** (works everywhere):
@@ -60,15 +60,15 @@ you want something lighter.
 ```bash
 git clone https://github.com/serenearyal/lexicon-style-naming
 mkdir -p ~/.claude/skills
-ln -s "$(pwd)/lexicon-style-naming/skills/naming-sprint" ~/.claude/skills/naming-sprint
+ln -s "$(pwd)/lexicon-style-naming/skills/lexicon-style-naming" ~/.claude/skills/lexicon-style-naming
 ```
 
-Then start a new Claude Code session and run `/naming-sprint <your brief>`.
+Then start a new Claude Code session and run `/lexicon-style-naming <your brief>`.
 
 ## What's inside
 
 ```
-skills/naming-sprint/
+skills/lexicon-style-naming/
   SKILL.md                        # the orchestration playbook
   references/
     lexicon-principles.md         # the seven rules, case studies, what to avoid
