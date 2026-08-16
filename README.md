@@ -1,10 +1,11 @@
-# naming-sprint
+# lexicon-style-naming
 
-A Claude Code skill that runs a real naming sprint - the way the great
-naming firms work - instead of a one-shot brainstorm.
+A Claude Code skill that runs a Lexicon Branding-style naming sprint - the
+way the firm that named Pentium, BlackBerry, Swiffer, Sonos, Azure, Vercel,
+and Windsurf works - instead of a one-shot brainstorm. (Unofficial; not
+affiliated with Lexicon Branding - see the disclaimer below.)
 
-The method is modeled on the public record of Lexicon Branding, the firm
-behind Pentium, BlackBerry, Swiffer, Sonos, Azure, and Windsurf: parallel
+The method is modeled on Lexicon's public record: parallel
 small creative teams (one kept deliberately blind to the product), volume
 generation with judgment banned, sound-symbolism-aware scoring, and
 separate linguistic/trademark/app-store screens that price risk instead of
@@ -50,9 +51,9 @@ you want something lighter.
 **Manually** (works everywhere):
 
 ```bash
-git clone https://github.com/YOURUSER/naming-sprint
+git clone https://github.com/YOURUSER/lexicon-style-naming
 mkdir -p ~/.claude/skills
-ln -s "$(pwd)/naming-sprint/skills/naming-sprint" ~/.claude/skills/naming-sprint
+ln -s "$(pwd)/lexicon-style-naming/skills/naming-sprint" ~/.claude/skills/naming-sprint
 ```
 
 Then start a new Claude Code session and run `/naming-sprint <your brief>`.
