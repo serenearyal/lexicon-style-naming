@@ -1,9 +1,16 @@
 # lexicon-style-naming
 
-A Claude Code skill that runs a Lexicon Branding-style naming sprint - the
+An agent skill that runs a Lexicon Branding-style naming sprint - the
 way the firm that named Pentium, BlackBerry, Swiffer, Sonos, Azure, Vercel,
 and Windsurf works - instead of a one-shot brainstorm. (Unofficial; not
 affiliated with Lexicon Branding - see the disclaimer below.)
+
+Written in the open [Agent Skills](https://agentskills.io) format (a folder
+with a `SKILL.md`), so it loads in Claude Code, the Claude apps, the Claude
+Agent SDK, and any other runtime that supports the format. The full
+pipeline expects an agent that can spawn parallel subagents, search the
+web, and run shell commands; a runtime without those degrades to a
+single-pass approximation (the skill says so out loud when that happens).
 
 The method is modeled on Lexicon's public record: parallel
 small creative teams (one kept deliberately blind to the product), volume
@@ -51,7 +58,7 @@ you want something lighter.
 **Manually** (works everywhere):
 
 ```bash
-git clone https://github.com/YOURUSER/lexicon-style-naming
+git clone https://github.com/serenearyal/lexicon-style-naming
 mkdir -p ~/.claude/skills
 ln -s "$(pwd)/lexicon-style-naming/skills/naming-sprint" ~/.claude/skills/naming-sprint
 ```
